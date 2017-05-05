@@ -1,3 +1,1 @@
-Welcome to the openag_brain wiki!
-
-- [[API Cookbook]]: useful commands for the OpenAg Food Computer API.
+See http://wiki.openag.media.mit.edu/
